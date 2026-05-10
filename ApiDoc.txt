@@ -1,0 +1,7 @@
+API DocumentationAll requests are directed to the Base URL: http://localhost:3000/api.  
+
+1. Todo Endpoints   GET /todos - Retrieves a list of tasks (supports pagination and search).Query Parameters: page (default: 1), limit (default: 10), search (text).  
+Response: JSON format containing an array of data and a pagination object.  POST /todos - Create a new task. Body: { “title”: “Task Name”, “description”: ‘Details’, “category_id”: 1 }.  
+PUT /todos/:id - Edit the entire task.  PATCH /todos/:id/complete - Changes the status to complete/incomplete.  DELETE /todos/:id - Deletes a task from the database.  
+
+2. Category Endpoints   GET /categories - Retrieves a list of all categories.  POST /categories - Creates a new category.  
